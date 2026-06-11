@@ -1,0 +1,42 @@
+:root {
+  --background: #0a0e1a;
+  --foreground: #e8eaed;
+  --card: #0f1420;
+  --card-foreground: #e8eaed;
+  --popover: #0f1420;
+  --popover-foreground: #e8eaed;
+  --primary: #06b6d4;
+  --primary-foreground: #0a0e1a;
+  --secondary: #1e293b;
+  --secondary-foreground: #e8eaed;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #10b981;
+  --accent-foreground: #0a0e1a;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 163, 184, 0.15);
+  --input: rgba(148, 163, 184, 0.15);
+  --input-background: #1e293b;
+  --ring: #06b6d4;
+  --radius: 0.5rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.glass-card {
+  background: rgba(15, 20, 32, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.gradient-border {
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(16, 185, 129, 0.1));
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.price-up { color: #10b981; }
+.price-down { color: #ef4444; }

@@ -1,0 +1,6 @@
+node_modules
+dist
+screenshots
+screenshot.mjs
+.DS_Store
+*.local
